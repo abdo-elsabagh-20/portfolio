@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Elshafei Mohamed — Full-Stack Developer passionate about crafting beautiful, performant web experiences." />
+  <title>Elshafei Mohamed · Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Phosphor Icons (lightweight, tree-shakeable) -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js" defer></script>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════ -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo"><span>&lt;</span>EM<span>/&gt;</span></a>
+    <ul class="nav-links" id="nav-links" role="list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section id="hero" aria-label="Introduction">
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <!-- Avatar -->
+    <div class="hero-avatar-wrap float reveal">
+      <img src="avatar.png" alt="Avatar representing Alex Morgan" class="hero-avatar" />
+      <div class="status-badge">
+        <span class="status-dot" aria-hidden="true"></span>
+        Available for hire
+      </div>
+    </div>
+
+    <!-- Text -->
+    <div class="hero-text">
+      <p class="hero-greeting reveal reveal-delay-1">Hello, World</p>
+      <h1 class="hero-name reveal reveal-delay-2">
+        I'm <span class="highlight">Elshafei Mohamed</span>
+      </h1>
+      <p class="hero-typed reveal reveal-delay-3">
+        <span id="typed-text"></span><span class="cursor" aria-hidden="true"></span>
+      </p>
+      <p class="hero-bio reveal reveal-delay-4">
+        I craft thoughtful digital experiences — from pixel-perfect interfaces
+        to robust back-end systems. Calm in approach, precise in execution,
+        and always driven by curiosity.
+      </p>
+      <div class="hero-cta reveal reveal-delay-5">
+        <a href="#projects" class="btn btn-primary">
+          <i class="ph ph-briefcase" aria-hidden="true"></i>
+          View My Work
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="ph ph-envelope" aria-hidden="true"></i>
+          Get In Touch
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════ -->
+<section id="about" aria-label="About me">
+  <div class="section-inner">
+    <p class="section-label reveal">About Me</p>
+    <h2 class="section-title reveal reveal-delay-1">A bit about who I am</h2>
+    <p class="section-sub reveal reveal-delay-2">
+      I'm a detail-oriented developer who believes great software starts with
+      empathy for the user and a solid foundation of clean code.
+    </p>
+
+    <div class="about-grid">
+      <!-- Card 1 — Bio -->
+      <div class="about-card reveal reveal-delay-1">
+        <div class="about-card-icon">👨‍💻</div>
+        <h3>Who I Am</h3>
+        <p>
+          Based in <strong>San Francisco, CA</strong>, I'm a full-stack developer
+          with a passion for blending aesthetics and functionality. I hold a
+          Bachelor's degree in Computer Science and have been building for the web
+          for over <strong>3 years</strong>. Outside of code, you'll find me hiking
+          mountain trails, reading design books, or obsessing over mechanical keyboards.
+        </p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Years Exp.</span></div>
+          <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Projects</span></div>
+          <div class="stat"><span class="stat-num">8</span><span class="stat-label">Open Source</span></div>
+        </div>
+      </div>
+
+      <!-- Card 2 — Interests -->
+      <div class="about-card reveal reveal-delay-2">
+        <div class="about-card-icon">🎯</div>
+        <h3>What I Focus On</h3>
+        <ul>
+          <li>Building fast, accessible web applications</li>
+          <li>Designing component-driven UI systems</li>
+          <li>Writing clean, well-documented code</li>
+          <li>Optimizing performance and Core Web Vitals</li>
+          <li>Contributing to open-source projects</li>
+          <li>Exploring AI-powered development tools</li>
+        </ul>
+      </div>
+
+      <!-- Card 3 — Education -->
+      <div class="about-card reveal reveal-delay-3">
+        <div class="about-card-icon">🎓</div>
+        <h3>Education</h3>
+        <ul>
+          <li><strong> Computer Science</strong> — MET College, 2023</li>
+          <li>Dean's List — 3 consecutive years</li>
+          <li>Google Developer Student Club lead</li>
+          <li>AWS Certified Solutions Architect</li>
+          <li>Meta Front-End Developer Certificate</li>
+        </ul>
+      </div>
+
+      <!-- Card 4 — Fun facts -->
+      <div class="about-card reveal reveal-delay-4">
+        <div class="about-card-icon">✨</div>
+        <h3>Fun Facts</h3>
+        <ul>
+          <li>Coffee ≥ 2 cups/day, no exceptions ☕</li>
+          <li>Contributor to 3 npm packages</li>
+          <li>Built my first website at age 14</li>
+          <li>Night owl who ships code at 2 AM</li>
+          <li>Fluent in English & Arabic</li>
+          <li>Currently learning Rust 🦀</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ════════════════════════════════════════
+     PROJECTS
+════════════════════════════════════════ -->
+<section id="projects" aria-label="Projects">
+  <div class="section-inner">
+    <p class="section-label reveal">Featured Work</p>
+    <h2 class="section-title reveal reveal-delay-1">Things I've Built</h2>
+    <p class="section-sub reveal reveal-delay-2">
+      A selection of projects I'm proud of — each one taught me something new.
+    </p>
+
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <article class="project-card reveal reveal-delay-1">
+        <div class="project-header">
+          <div class="project-emoji">🛒</div>
+          <div class="project-links">
+            <a href="#" class="project-link" aria-label="View source code on GitHub" title="Source Code">
+              <i class="ph ph-github-logo" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="project-link" aria-label="View live demo" title="Live Demo">
+              <i class="ph ph-arrow-square-out" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <h3>ShopSphere</h3>
+        <p>A full-featured e-commerce platform with real-time inventory, Stripe payments, and a headless CMS backend. Optimized to score 98+ on Lighthouse.</p>
+        <div class="project-tags">
+          <span class="tag">Next.js</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Stripe</span>
+          <span class="tag">PostgreSQL</span>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card reveal reveal-delay-2">
+        <div class="project-header">
+          <div class="project-emoji">🤖</div>
+          <div class="project-links">
+            <a href="#" class="project-link" aria-label="Source code" title="Source Code">
+              <i class="ph ph-github-logo" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="project-link" aria-label="Live demo" title="Live Demo">
+              <i class="ph ph-arrow-square-out" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <h3>ChatGenius</h3>
+        <p>An AI-powered chat assistant built with the OpenAI API. Supports context-aware multi-turn conversations, markdown rendering, and voice input.</p>
+        <div class="project-tags">
+          <span class="tag">React</span>
+          <span class="tag">OpenAI API</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">WebSockets</span>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card reveal reveal-delay-3">
+        <div class="project-header">
+          <div class="project-emoji">📊</div>
+          <div class="project-links">
+            <a href="#" class="project-link" aria-label="Source code" title="Source Code">
+              <i class="ph ph-github-logo" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="project-link" aria-label="Live demo" title="Live Demo">
+              <i class="ph ph-arrow-square-out" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <h3>DataPulse</h3>
+        <p>A real-time analytics dashboard for SaaS products. Visualizes user funnels, revenue charts, and cohort retention with live WebSocket updates.</p>
+        <div class="project-tags">
+          <span class="tag">Vue.js</span>
+          <span class="tag">D3.js</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">Redis</span>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="project-card reveal reveal-delay-4">
+        <div class="project-header">
+          <div class="project-emoji">🌱</div>
+          <div class="project-links">
+            <a href="#" class="project-link" aria-label="Source code" title="Source Code">
+              <i class="ph ph-github-logo" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="project-link" aria-label="Live demo" title="Live Demo">
+              <i class="ph ph-arrow-square-out" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <h3>GreenTrack</h3>
+        <p>A carbon-footprint tracker that helps individuals and teams monitor their environmental impact. Integrates with travel APIs and utility providers.</p>
+        <div class="project-tags">
+          <span class="tag">React Native</span>
+          <span class="tag">GraphQL</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">Expo</span>
+        </div>
+      </article>
+
+      <!-- Project 5 -->
+      <article class="project-card reveal reveal-delay-5">
+        <div class="project-header">
+          <div class="project-emoji">🔐</div>
+          <div class="project-links">
+            <a href="#" class="project-link" aria-label="Source code" title="Source Code">
+              <i class="ph ph-github-logo" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="project-link" aria-label="Live demo" title="Live Demo">
+              <i class="ph ph-arrow-square-out" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <h3>Vaultify</h3>
+        <p>End-to-end encrypted password manager with zero-knowledge architecture. AES-256 client-side encryption, browser extension, and mobile app.</p>
+        <div class="project-tags">
+          <span class="tag">Svelte</span>
+          <span class="tag">Rust</span>
+          <span class="tag">WebCrypto</span>
+          <span class="tag">SQLite</span>
+        </div>
+      </article>
+
+      <!-- Project 6 -->
+      <article class="project-card reveal reveal-delay-1">
+        <div class="project-header">
+          <div class="project-emoji">🎵</div>
+          <div class="project-links">
+            <a href="#" class="project-link" aria-label="Source code" title="Source Code">
+              <i class="ph ph-github-logo" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="project-link" aria-label="Live demo" title="Live Demo">
+              <i class="ph ph-arrow-square-out" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <h3>BeatForge</h3>
+        <p>A browser-based digital audio workstation with a step sequencer, sample library, and real-time audio effects — all powered by the Web Audio API.</p>
+        <div class="project-tags">
+          <span class="tag">Vanilla JS</span>
+          <span class="tag">Web Audio API</span>
+          <span class="tag">Canvas</span>
+          <span class="tag">IndexedDB</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ════════════════════════════════════════
+     SKILLS
+════════════════════════════════════════ -->
+<section id="skills" aria-label="Skills">
+  <div class="section-inner">
+    <div class="skills-layout">
+      <!-- Text side -->
+      <div class="skills-text">
+        <p class="section-label reveal">Tech Stack</p>
+        <h2 class="section-title reveal reveal-delay-1">What I Work With</h2>
+        <p style="color:var(--text-muted);line-height:1.8;margin-bottom:28px;" class="reveal reveal-delay-2">
+          I enjoy working across the full stack — from designing pixel-perfect
+          interfaces to spinning up scalable back-end services. Here are my
+          primary tools and technologies.
+        </p>
+
+        <!-- Floating skill pills -->
+        <ul class="skills-list reveal reveal-delay-3" aria-label="Skills list">
+          <li class="skill-pill">JavaScript</li>
+          <li class="skill-pill">TypeScript</li>
+          <li class="skill-pill">React</li>
+          <li class="skill-pill">Next.js</li>
+          <li class="skill-pill">Vue.js</li>
+          <li class="skill-pill">Node.js</li>
+          <li class="skill-pill">Python</li>
+          <li class="skill-pill">FastAPI</li>
+          <li class="skill-pill">PostgreSQL</li>
+          <li class="skill-pill">MongoDB</li>
+          <li class="skill-pill">Docker</li>
+          <li class="skill-pill">AWS</li>
+          <li class="skill-pill">Git</li>
+          <li class="skill-pill">Figma</li>
+          <li class="skill-pill">GraphQL</li>
+          <li class="skill-pill">Rust</li>
+        </ul>
+      </div>
+
+      <!-- Orbit side -->
+      <div class="orbit-wrap reveal reveal-delay-2" aria-hidden="true">
+        <div class="orbit-ring">
+          <div class="orbit-center">💻</div>
+
+          <div class="orbit-item"><span title="React">⚛️</span><span>React</span></div>
+          <div class="orbit-item"><span title="Node.js">🟩</span><span>Node</span></div>
+          <div class="orbit-item"><span title="Python">🐍</span><span>Python</span></div>
+          <div class="orbit-item"><span title="TypeScript">🔷</span><span>TS</span></div>
+          <div class="orbit-item"><span title="Docker">🐳</span><span>Docker</span></div>
+          <div class="orbit-item"><span title="AWS">☁️</span><span>AWS</span></div>
+          <div class="orbit-item"><span title="PostgreSQL">🗄️</span><span>SQL</span></div>
+          <div class="orbit-item"><span title="Figma">🎨</span><span>Figma</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ════════════════════════════════════════
+     FOOTER / CONTACT
+════════════════════════════════════════ -->
+<footer id="contact" role="contentinfo">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">Elshafei Mohamed</div>
+      <p class="footer-tagline">Building things for the web, one pixel at a time.</p>
+    </div>
+
+    <nav class="social-links" aria-label="Social links">
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+        <i class="ph ph-github-logo" aria-hidden="true"></i>
+      </a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+        <i class="ph ph-linkedin-logo" aria-hidden="true"></i>
+      </a>
+      <a href="mailto:alex@example.com" class="social-link" aria-label="Send email">
+        <i class="ph ph-envelope" aria-hidden="true"></i>
+      </a>
+      <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitter/X">
+        <i class="ph ph-x-logo" aria-hidden="true"></i>
+      </a>
+    </nav>
+
+    <div class="footer-bottom">
+      <span>© 2026 Elshafei Mohamed. All rights reserved.</span>
+      <span>Designed &amp; built with <span style="color:var(--accent)">♥</span> and lots of ☕</span>
+      <a href="mailto:Elshafei@example.com">Elshafei@example.com</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button id="back-top" aria-label="Back to top" title="Back to top">
+  <i class="ph ph-arrow-up" aria-hidden="true"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
